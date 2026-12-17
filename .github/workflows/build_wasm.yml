@@ -1,0 +1,79 @@
+
+name: Build WASM Mode
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - master
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  build-wasm:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+
+      - name: Setup Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Build WASM-GC Offline Client
+        run: |
+          chmod +x ./gradlew
+          ./gradlew target_teavm_wasm_gc:makeMainWasmClientBundle --no-daemon
+
+      - name: Collect WASM-GC files
+        shell: bash
+        run: |
+          mkdir -p dist
+
+          SOURCE="target_teavm_wasm_gc/javascript_dist"
+
+          if [ ! -d "$SOURCE" ]; then
+            echo "::error::WASM output directory not found"
+            exit 1
+          fi
+
+          echo "Generated files:"
+          find "$SOURCE" -maxdepth 3 -type f
+
+          mapfile -t html_files < <(
+            find "$SOURCE" -maxdepth 2 -type f -iname '*offline*.html'
+          )
+
+          if [ "${#html_files[@]}" -eq 0 ]; then
+            echo "::error::Offline HTML not found"
+            exit 1
+          fi
+
+          if [ "${#html_files[@]}" -gt 1 ]; then
+            echo "::error::Multiple offline HTML files found"
+            printf '%s\n' "${html_files[@]}"
+            exit 1
+          fi
+
+          cp -a "$SOURCE"/. dist/
+
+          echo "WASM-GC output collected:"
+          find dist -type f
+          du -sh dist
+
+      - name: Upload WASM-GC Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: EaglercraftX-1.8.8-WASM-GC-Offline
+          path: dist/
+          if-no-files-found: error
+          retention-days: 30
