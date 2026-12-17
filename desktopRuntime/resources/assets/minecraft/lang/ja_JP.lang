@@ -794,6 +794,109 @@ gui.all=すべて
 gui.back=戻る
 gui.cancel=キャンセル
 gui.done=完了
+
+eaglercraft.resourcePack.prompt.title='%s' をどうしますか？
+eaglercraft.resourcePack.prompt.text=ヒント: リソースパック選択時に Shift キーを押し続けると、この画面をスキップできます！
+eaglercraft.resourcePack.prompt.delete=このリソースパックを削除
+eaglercraft.resourcePack.prompt.add=このリソースパックを選択
+eaglercraft.resourcePack.load.refreshing=リソースを更新しています...
+eaglercraft.resourcePack.load.pleaseWait=しばらくお待ちください。
+eaglercraft.resourcePack.load.loading=リソースパックを読み込み中...
+eaglercraft.resourcePack.load.deleting=リソースパックを削除中...
+
+eaglercraft.gui.exitKey='%s' キーを押すと閉じることができます！
+eaglercraft.gui.exitKeyRetarded=バッククォート（`）キーで画面を閉じてください！
+eaglercraft.gui.continue=続行
+
+eaglercraft.menu.forkOnGitlab=Minecraft Realms
+eaglercraft.menu.editProfile=終了
+eaglercraft.menu.openToLan=招待
+eaglercraft.menu.closeLan=共有を停止
+
+eaglercraft.editProfile.title=プロフィールを編集
+eaglercraft.editProfile.username=ユーザー名
+eaglercraft.editProfile.playerSkin=プレイヤースキン
+eaglercraft.editProfile.addSkin=スキンを追加
+eaglercraft.editProfile.clearSkin=リストをクリア
+eaglercraft.editProfile.capes=マント
+eaglercraft.editProfile.disableFNAW=(注意: FNAWスキンを無効にするには「設定...」>「スキンのカスタマイズ」を開いてください)
+eaglercraft.editProfile.enableFNAW=(注意: FNAWスキンを有効にするには「設定...」>「スキンのカスタマイズ」を開いてください)
+
+eaglercraft.editCape.title=マントを編集
+eaglercraft.editCape.playerCape=プレイヤーマント
+eaglercraft.editCape.addCape=マントを追加
+eaglercraft.editCape.clearCape=リストをクリア
+
+eaglercraft.editProfile.importExport=インポート/エクスポート
+
+eaglercraft.defaultUsernameDetected.title=デフォルトのユーザー名が検出されました
+eaglercraft.defaultUsernameDetected.text0=ユーザー名「%s」はMinecraftによって自動生成されました
+eaglercraft.defaultUsernameDetected.text1=大規模なサーバーでは、すでに使用されている可能性があります
+eaglercraft.defaultUsernameDetected.text2=別のユーザー名に変更しますか？
+eaglercraft.defaultUsernameDetected.changeUsername=ユーザー名を変更
+eaglercraft.defaultUsernameDetected.continueAnyway=このまま続行
+eaglercraft.defaultUsernameDetected.doNotShow=次回から表示しない
+
+eaglercraft.settingsBackup.importExport.title=何をしますか？
+eaglercraft.settingsBackup.importExport.import=プロフィールと設定をインポート...
+eaglercraft.settingsBackup.importExport.export=プロフィールと設定をエクスポート...
+
+eaglercraft.settingsBackup.import.title=プロフィールと設定をインポート
+eaglercraft.settingsBackup.import.option.profile=プロフィールをインポート:
+eaglercraft.settingsBackup.import.option.settings=設定をインポート:
+eaglercraft.settingsBackup.import.option.servers=サーバーをインポート:
+eaglercraft.settingsBackup.import.option.resourcePacks=リソースパックをインポート:
+eaglercraft.settingsBackup.import.option.import=インポート
+
+eaglercraft.settingsBackup.export.title=プロフィールと設定をエクスポート
+eaglercraft.settingsBackup.export.option.profile=プロフィールをエクスポート:
+eaglercraft.settingsBackup.export.option.settings=設定をエクスポート:
+eaglercraft.settingsBackup.export.option.servers=サーバーをエクスポート:
+eaglercraft.settingsBackup.export.option.resourcePacks=リソースパックをエクスポート:
+eaglercraft.settingsBackup.export.option.export=エクスポート
+
+eaglercraft.settingsBackup.exporting.1=プロフィールをエクスポート中...
+eaglercraft.settingsBackup.exporting.2=お待ちください。
+
+eaglercraft.settingsBackup.exporting.failed.1=エクスポートに失敗しました！
+eaglercraft.settingsBackup.exporting.failed.2=EPKをコンパイルできませんでした
+
+eaglercraft.settingsBackup.importing.1=プロフィールをインポート中...
+eaglercraft.settingsBackup.importing.2=お待ちください。
+
+eaglercraft.settingsBackup.importing.failed.1=インポートに失敗しました！
+eaglercraft.settingsBackup.importing.failed.2=EPKを読み込めませんでした
+
+eaglercraft.resourcePack.importFailed.1=インポートに失敗しました！
+eaglercraft.resourcePack.importFailed.2=ZIPファイルをインポートできませんでした
+
+eaglercraft.singleplayer.integratedStartup=開始しています...
+
+eaglercraft.addServer.SSLWarn1=現在、https:のページを使用しています！
+eaglercraft.addServer.SSLWarn2=HTML5では wss:// のみ使用できます
+
+eaglercraft.chat.exit=チャットを終了
+
+eaglercraft.handshakeApprove.plaintext.title=プロトコルに関する警告
+
+eaglercraft.handshakeApprove.plaintext.body.0=§eこのサーバーのサードパーティ製ログインシステムは
+eaglercraft.handshakeApprove.plaintext.body.1=§e安全でない平文パスワード認証を使用しています
+
+eaglercraft.handshakeApprove.plaintext.body.3=これは、サーバーの管理者や
+eaglercraft.handshakeApprove.plaintext.body.4=接続時に使用するプロキシによって
+eaglercraft.handshakeApprove.plaintext.body.5=パスワードが盗まれる可能性があることを意味します
+
+eaglercraft.handshakeApprove.plaintext.body.7=§7続行しますか？
+
+eaglercraft.handshakeApprove.unsupportedAuth.title=未対応のプロトコル
+
+eaglercraft.handshakeApprove.unsupportedAuth.body.0=§cこのサーバーのログインシステムは
+eaglercraft.handshakeApprove.unsupportedAuth.body.1=§cこのクライアントではサポートされていないプロトコルを使用しています
+
+eaglercraft.handshakeApprove.unsupportedAuth.body.3=最新バージョンのEaglercraftX、
+eaglercraft.handshakeApprove.unsupportedAuth.body.4=またはこのサーバー向けに作られた
+eaglercraft.handshakeApprove.unsupportedAuth.body.5=別のフォークを使用しているか確認してください
+
 gui.down=下
 gui.no=いいえ
 gui.none=なし
@@ -2515,3 +2618,151 @@ translation.test.invalid=hi %
 translation.test.invalid2=hi %s
 translation.test.none=Hello, world!
 translation.test.world=world
+
+
+eaglercraft.options.hud.fps=FPSを表示
+eaglercraft.options.hud.coords=座標を表示
+eaglercraft.options.hud.stats=ステータスHUDを表示
+eaglercraft.options.hud.world=ワールドHUDを表示
+eaglercraft.options.hud.player=プレイヤーを表示
+eaglercraft.options.hud.note=座標の表示を無効にするには「ビデオ設定」を確認してください
+eaglercraft.options.hud.24h=24時間表示
+eaglercraft.options.chunkFix=チャンクラグ修正
+eaglercraft.options.fog=霧
+eaglercraft.options.fxaa=FXAAアンチエイリアス
+eaglercraft.options.fxaa.auto=自動
+eaglercraft.options.fastMath=高速演算
+eaglercraft.options.fastMath.0=OFF
+eaglercraft.options.fastMath.1=低
+eaglercraft.options.fastMath.2=高
+eaglercraft.options.dynamicLights=動的ライティング
+
+eaglercraft.key.function=ファンクション
+eaglercraft.key.zoomCamera=カメラズーム
+eaglercraft.key.close=画面を閉じる
+
+eaglercraft.disconnect.tooManyRequests=リクエストが多すぎます！
+
+eaglercraft.auth.required=認証が必要です
+eaglercraft.auth.continue=サーバーに参加
+
+eaglercraft.shaders.gui.optionsButton=シェーダー...
+eaglercraft.shaders.gui.title=シェーダー
+eaglercraft.shaders.gui.enable=シェーダーを有効化
+eaglercraft.shaders.gui.headerTier1=シンプルなエフェクト（高速）
+eaglercraft.shaders.gui.headerTier2=中程度のエフェクト（やや低速）
+
+
+eaglercraft.shaders.gui.option.WAVING_BLOCKS.label=草ブロックの揺れ
+
+eaglercraft.shaders.gui.option.WAVING_BLOCKS.desc.0=草や葉のブロックが風に揺れる、昔ながらのバニラシェーダーです
+eaglercraft.shaders.gui.option.WAVING_BLOCKS.desc.2=ON: 低速、複雑な処理
+eaglercraft.shaders.gui.option.WAVING_BLOCKS.desc.3=OFF: 高速、シンプルな処理
+
+eaglercraft.shaders.gui.option.DYNAMIC_LIGHTS.label=動的ライティング
+
+eaglercraft.shaders.gui.option.DYNAMIC_LIGHTS.desc.0=松明、グロウストーン、ジャック・オ・ランタンなどを手に持ったり地面に落としたりすると、周囲を照らします
+eaglercraft.shaders.gui.option.DYNAMIC_LIGHTS.desc.2=プレイヤーの近くに大量の光源がない限り、通常FPSへの影響はありません
+eaglercraft.shaders.gui.option.DYNAMIC_LIGHTS.desc.4=ON: 動的ライティングを有効化
+eaglercraft.shaders.gui.option.DYNAMIC_LIGHTS.desc.5=OFF: 動的ライティングを無効化
+
+eaglercraft.shaders.gui.option.GLOBAL_AMBIENT_OCCLUSION.label=グローバルSSAO
+
+eaglercraft.shaders.gui.option.GLOBAL_AMBIENT_OCCLUSION.desc.0=バニラMinecraftの「スムースライティング」では表現できない画面上の領域に、リアルなスクリーンスペース・アンビエントオクルージョン（SSAO）を適用します
+eaglercraft.shaders.gui.option.GLOBAL_AMBIENT_OCCLUSION.desc.2=静止中の最大FPSが低下する代わりに、チャンク更新によるラグを大幅に軽減できます
+eaglercraft.shaders.gui.option.GLOBAL_AMBIENT_OCCLUSION.desc.4=ON: SSAOを使用
+eaglercraft.shaders.gui.option.GLOBAL_AMBIENT_OCCLUSION.desc.5=OFF: バニラ設定を使用
+
+eaglercraft.shaders.gui.option.SHADOWS_SUN.label=太陽の影の距離
+
+eaglercraft.shaders.gui.option.SHADOWS_SUN.desc.0=太陽と月がワールドに影を落とすようになります。ほぼ確実に有効にすることをおすすめします
+eaglercraft.shaders.gui.option.SHADOWS_SUN.desc.2=0: オフ
+eaglercraft.shaders.gui.option.SHADOWS_SUN.desc.3=1: 16ブロック
+eaglercraft.shaders.gui.option.SHADOWS_SUN.desc.4=2: 32ブロック
+eaglercraft.shaders.gui.option.SHADOWS_SUN.desc.5=3: 64ブロック
+eaglercraft.shaders.gui.option.SHADOWS_SUN.desc.6=4: 128ブロック
+
+eaglercraft.shaders.gui.option.SHADOWS_COLORED.label=カラーシャドウ
+
+eaglercraft.shaders.gui.option.SHADOWS_COLORED.desc.0=色付きガラスなどのブロックが、色の付いた影を落とすようになります
+eaglercraft.shaders.gui.option.SHADOWS_COLORED.desc.2=ON: カラーシャドウ（低速）
+eaglercraft.shaders.gui.option.SHADOWS_COLORED.desc.3=OFF: グレースケールシャドウ（高速）
+
+eaglercraft.shaders.gui.option.SHADOWS_SMOOTHED.label=滑らかな影
+
+eaglercraft.shaders.gui.option.SHADOWS_SMOOTHED.desc.0=太陽光や動的光源の影の輪郭を滑らかにし、ギザギザを軽減します
+eaglercraft.shaders.gui.option.SHADOWS_SMOOTHED.desc.2=ON: 滑らかな影（低速）
+eaglercraft.shaders.gui.option.SHADOWS_SMOOTHED.desc.3=OFF: ギザギザのある影（高速）
+
+eaglercraft.shaders.gui.option.REFLECTIONS_PARABOLOID.label=環境マッピング
+
+eaglercraft.shaders.gui.option.REFLECTIONS_PARABOLOID.desc.0=環境マップを描画し、透明なブロックや動くエンティティに周囲の景色を反射させます
+eaglercraft.shaders.gui.option.REFLECTIONS_PARABOLOID.desc.2=デュアルパラボロイドマッピングを使用します。一般的なキューブマップのように6回描画する代わりに、わずか2回の描画ですべての反射を処理できます
+eaglercraft.shaders.gui.option.REFLECTIONS_PARABOLOID.desc.4=ON: 環境マップを描画（低速）
+eaglercraft.shaders.gui.option.REFLECTIONS_PARABOLOID.desc.5=OFF: 環境マップを無効化（高速）
+
+eaglercraft.shaders.gui.option.REALISTIC_WATER.label=リアルな水面
+
+eaglercraft.shaders.gui.option.REALISTIC_WATER.desc.0=水面をリアルに描画し、反射・屈折効果を追加します。レイトレーシングを使用します
+eaglercraft.shaders.gui.option.REALISTIC_WATER.desc.2=ON: リアルな水面を描画（低速）
+eaglercraft.shaders.gui.option.REALISTIC_WATER.desc.3=OFF: バニラの水面を描画（高速）
+
+eaglercraft.shaders.gui.option.LIGHT_SHAFTS.label=ゴッドレイ
+
+eaglercraft.shaders.gui.option.LIGHT_SHAFTS.desc.0=太陽光や月光の影に光の筋（ゴッドレイ）を描画します
+eaglercraft.shaders.gui.option.LIGHT_SHAFTS.desc.2=描画距離がシャドウマップのサイズを超えると、見た目が不自然になる場合があります
+eaglercraft.shaders.gui.option.LIGHT_SHAFTS.desc.4=ON: ゴッドレイを有効化（低速）
+eaglercraft.shaders.gui.option.LIGHT_SHAFTS.desc.5=OFF: ゴッドレイを無効化（高速）
+
+eaglercraft.shaders.gui.option.SCREEN_SPACE_REFLECTIONS.label=レイトレーシング
+
+eaglercraft.shaders.gui.option.SCREEN_SPACE_REFLECTIONS.desc.0=ブロックからの反射をレイトレーシングで描画します
+eaglercraft.shaders.gui.option.SCREEN_SPACE_REFLECTIONS.desc.2=高度な最適化により、FPSへの影響は小さく、古いハードウェアにも対応しています
+eaglercraft.shaders.gui.option.SCREEN_SPACE_REFLECTIONS.desc.4=レイマーチングとレイトレーシングの両方を使用します。まず画面上の反射対象となるピクセル群をレイマーチングで特定・追跡し、そのデータを複数フレーム間で再投影することで、レイマーチング処理を数秒に1回程度に抑えています
+eaglercraft.shaders.gui.option.SCREEN_SPACE_REFLECTIONS.desc.6=ON: レイトレーシングを有効化（低速）
+eaglercraft.shaders.gui.option.SCREEN_SPACE_REFLECTIONS.desc.7=OFF: レイトレーシングを無効化（高速）
+
+eaglercraft.shaders.gui.option.POST_LENS_DISTORION.label=レンズ歪み
+
+eaglercraft.shaders.gui.option.POST_LENS_DISTORION.desc.0=色収差やレンズの歪みを描画します
+eaglercraft.shaders.gui.option.POST_LENS_DISTORION.desc.2=ON: レンズ歪みを有効化（低速）
+eaglercraft.shaders.gui.option.POST_LENS_DISTORION.desc.3=OFF: レンズ歪みを無効化（高速）
+
+eaglercraft.shaders.gui.option.POST_LENS_FLARES.label=レンズフレア
+
+eaglercraft.shaders.gui.option.POST_LENS_FLARES.desc.0=太陽に映画のようなレンズフレアを描画します
+eaglercraft.shaders.gui.option.POST_LENS_FLARES.desc.2=ON: レンズフレアを有効化（低速）
+eaglercraft.shaders.gui.option.POST_LENS_FLARES.desc.3=OFF: レンズフレアを無効化（高速）
+
+eaglercraft.shaders.gui.option.POST_BLOOM.label=ブルーム
+
+eaglercraft.shaders.gui.option.POST_BLOOM.desc.0=発光テクスチャや太陽光にブルーム効果を適用します
+eaglercraft.shaders.gui.option.POST_BLOOM.desc.2=ON: ブルームを有効化（低速）
+eaglercraft.shaders.gui.option.POST_BLOOM.desc.3=OFF: ブルームを無効化（高速）
+
+eaglercraft.shaders.gui.option.POST_FXAA.label=FXAA
+
+eaglercraft.shaders.gui.option.POST_FXAA.desc.0=後処理でFXAAアンチエイリアスを適用します
+eaglercraft.shaders.gui.option.POST_FXAA.desc.2=従来のMSAAでは拡大されたテクスチャのピクセルを滑らかにできないため、Minecraftに適したアンチエイリアス方式です
+eaglercraft.shaders.gui.option.POST_FXAA.desc.4=ON: FXAAを有効化（低速）
+eaglercraft.shaders.gui.option.POST_FXAA.desc.5=OFF: FXAAを無効化（高速）
+
+eaglercraft.shaders.gui.option.SUBSURFACE_SCATTERING.label=表面下散乱
+
+eaglercraft.shaders.gui.option.SUBSURFACE_SCATTERING.desc.0=太陽光の計算に表面下散乱を適用します。影を有効にする必要があります！
+eaglercraft.shaders.gui.option.SUBSURFACE_SCATTERING.desc.2=主に草や葉のブロックを太陽光の下でリアルに見せるための効果ですが、現実を完全に再現するものではありません
+eaglercraft.shaders.gui.option.SUBSURFACE_SCATTERING.desc.4=ON: 表面下散乱を有効化（低速）
+eaglercraft.shaders.gui.option.SUBSURFACE_SCATTERING.desc.5=OFF: 表面下散乱を無効化（高速）
+
+eaglercraft.shaders.gui.unsupported.title=このデバイスではシェーダーを使用できません！
+eaglercraft.shaders.gui.unsupported.reason.hdrFramebuffer=理由: HDRレンダーターゲットに対応していません
+eaglercraft.shaders.gui.unsupported.reason.oldOpenGLVersion=理由: OpenGL ES 3.0 に対応していません！
+
+eaglercraft.shaders.debugMenuTip=%s+4 キーを押すとシェーダーデバッグメニューを開けます
+
+eaglercraft.command.skull.tip=カスタムヘッドを作成するには /eagskull を使用してください
+eaglercraft.command.skull.usage=/eagskull
+eaglercraft.command.skull.nopermission=チートが有効になっていません！
+eaglercraft.command.skull.feedback=新しいヘッドを作成しました: "%s"
+eaglercraft.command.skull.error.invalid.format=無効または未対応の画像ファイルです！
+eaglercraft.command.skull.error.invalid.skin=画像サイズ %dx%d は有効なMinecraftスキンではありません！
