@@ -48,23 +48,23 @@ jobs:
 
           if [ "${#files[@]}" -eq 0 ]; then
             echo "::error::No offline HTML found"
-            find . -type f \( -iname '*.html' -o -iname '*.zip' \)
+            find . -type f -iname '*.html'
             exit 1
           fi
 
-          # Prefer English offline HTML
           selected=""
+
           for file in "${files[@]}"; do
-            if [[ "$file" =~ [Ee][Nn][_ -]?[Uu][Ss] ]]; then
+            lower_file=$(basename "$file" | tr '[:upper:]' '[:lower:]')
+            if [[ "$lower_file" == *"en_us"* ]]; then
               selected="$file"
               break
             fi
           done
 
-          # If no English version, use the only available HTML
           if [ -z "$selected" ]; then
             if [ "${#files[@]}" -ne 1 ]; then
-              echo "::error::Multiple HTML files found; cannot select safely"
+              echo "::error::Multiple HTML files found"
               printf '%s\n' "${files[@]}"
               exit 1
             fi
