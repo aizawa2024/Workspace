@@ -810,7 +810,7 @@ eaglercraft.gui.continue=続行
 
 eaglercraft.menu.forkOnGitlab=Minecraft Realms
 eaglercraft.menu.editProfile=終了
-eaglercraft.menu.openToLan=招待
+eaglercraft.menu.openToLan=LANに公開
 eaglercraft.menu.closeLan=共有を停止
 
 eaglercraft.editProfile.title=プロフィールを編集
