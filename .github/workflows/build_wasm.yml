@@ -10,6 +10,8 @@ on:
 
 permissions:
   contents: read
+  pages: write
+  id-token: write
 
 jobs:
   build-wasm:
@@ -29,7 +31,7 @@ jobs:
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v4
 
-      - name: Build WASM-GC Offline Client
+      - name: Build WASM-GC Client
         run: |
           chmod +x ./gradlew
           ./gradlew target_teavm_wasm_gc:makeMainWasmClientBundle --no-daemon
@@ -49,31 +51,25 @@ jobs:
           echo "Generated files:"
           find "$SOURCE" -maxdepth 3 -type f
 
-          mapfile -t html_files < <(
-            find "$SOURCE" -maxdepth 2 -type f -iname '*offline*.html'
-          )
-
-          if [ "${#html_files[@]}" -eq 0 ]; then
-            echo "::error::Offline HTML not found"
-            exit 1
-          fi
-
-          if [ "${#html_files[@]}" -gt 1 ]; then
-            echo "::error::Multiple offline HTML files found"
-            printf '%s\n' "${html_files[@]}"
-            exit 1
-          fi
-
           cp -a "$SOURCE"/. dist/
+
+          if [ -z "$(find dist -type f -print -quit)" ]; then
+            echo "::error::No WASM files found"
+            exit 1
+          fi
 
           echo "WASM-GC output collected:"
           find dist -type f
           du -sh dist
 
-      - name: Upload WASM-GC Artifact
-        uses: actions/upload-artifact@v4
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages Artifact
+        uses: actions/upload-pages-artifact@v3
         with:
-          name: EaglercraftX-1.8.8-WASM-GC-Offline
           path: dist/
-          if-no-files-found: error
-          retention-days: 30
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
